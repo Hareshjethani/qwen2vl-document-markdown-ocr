@@ -79,7 +79,7 @@ pip install -q transformers==4.47.0 \
     Pillow \
     matplotlib \
     sentencepiece
-    ```
+```
 Training Pipeline
 1. Load Datasets
 Nougat dataset

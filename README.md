@@ -52,17 +52,18 @@ load_dataset("unsloth/LaTeX_OCR", split="train")
 Model Information
 ```
 Base Model:
-
+```python
 Qwen/Qwen2-VL-2B-Instruct
-
+```
 Fine-Tuning Method:
 
 LoRA
+```python
 QLoRA (4-bit)
 Installation
-
+```
 Install dependencies:
-
+```python
 pip install -q --upgrade pip
 
 pip install -q transformers==4.47.0 \
@@ -78,6 +79,7 @@ pip install -q transformers==4.47.0 \
     Pillow \
     matplotlib \
     sentencepiece
+    ```
 Training Pipeline
 1. Load Datasets
 Nougat dataset
@@ -102,14 +104,18 @@ Compare:
 Zero-shot predictions
 Fine-tuned predictions
 Example Prompt
+```python
 Convert this document image to structured Markdown.
 Output only the Markdown content, nothing else.
+```
 Project Structure
+```python
 ├── AI_Assign05_22P-9077 & 22F-3876.ipynb
 ├── README.md
 ├── outputs/
 ├── images/
 └── models/
+```
 Hardware Used
 NVIDIA Tesla T4 GPU
 CUDA Support

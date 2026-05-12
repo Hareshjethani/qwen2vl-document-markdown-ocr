@@ -50,7 +50,7 @@ Loaded directly from HuggingFace:
 ```python
 load_dataset("unsloth/LaTeX_OCR", split="train")
 Model Information
-
+```
 Base Model:
 
 Qwen/Qwen2-VL-2B-Instruct
